@@ -1255,3 +1255,23 @@ To https://github.com/k-narihakodatenissan/hakodatenissan.git
 done 
 ===== 2026/12/02  8:45:01.63 ===== 
 Already up to date.
+warning: in the working copy of 'publish_log.txt', LF will be replaced by CRLF the next time Git touches it
+[main b0e0ae4] update 2026/12/02  8:45:02.59
+ Committer: 成澤 邦彦 <PHT001420@dealers.jp.nissan.biz>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly:
+
+    git config --global user.name "Your Name"
+    git config --global user.email you@example.com
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 2 files changed, 887 insertions(+), 11100 deletions(-)
+To https://github.com/k-narihakodatenissan/hakodatenissan.git
+   d830511..b0e0ae4  main -> main
+done 
+===== 2026/12/02 10:34:05.43 ===== 
+Already up to date.
